@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-soft: var(--paper-soft);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-muza: var(--muza);
+  --color-muza-dark: var(--muza-dark);
+  --color-prosto: var(--prosto);
+  --color-prosto-dark: var(--prosto-dark);
+  --color-signal: var(--signal);
+  --color-signal-ink: var(--signal-ink);
+  --font-body: var(--font-body);
+  --font-display: var(--font-display);
+  --spacing-page: var(--page-gutter);
+}
+
+:root {
+  --paper: #f3f0e8;
+  --paper-soft: #fbfaf6;
+  --ink: #18211d;
+  --ink-muted: #4e5b54;
+  --line: #aeb7b0;
+  --muza: #6d4ad8;
+  --muza-dark: #38227f;
+  --prosto: #3f7f41;
+  --prosto-dark: #214c2b;
+  --signal: #f05a38;
+  --signal-ink: #b33b21;
+  --font-body: "Golos Text Variable", "Segoe UI", sans-serif;
+  --font-display: "Unbounded Variable", "Arial", sans-serif;
+  --page-gutter: clamp(1rem, 4vw, 4.5rem);
+  --content-max: 90rem;
+  --focus: #005fcc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+
+a {
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.08em;
+}
+
+button,
+a,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline-color: Highlight;
+  }
+}

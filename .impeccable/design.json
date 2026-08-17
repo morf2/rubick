@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-17T19:22:30+07:00",
+  "title": "Design System: Два НКО Рубцовска",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Тёплая бумага",
+        "canonical": "#f3f0e8",
+        "tonalRamp": [
+          "oklch(15% 0.011 89.7)",
+          "oklch(27% 0.011 89.7)",
+          "oklch(39% 0.011 89.7)",
+          "oklch(51% 0.011 89.7)",
+          "oklch(63% 0.011 89.7)",
+          "oklch(75% 0.011 89.7)",
+          "oklch(87% 0.011 89.7)",
+          "oklch(95% 0.011 89.7)"
+        ]
+      },
+      "paper-soft": {
+        "role": "neutral",
+        "displayName": "Светлая бумага",
+        "canonical": "#fbfaf6",
+        "tonalRamp": [
+          "oklch(15% 0.005 95.1)",
+          "oklch(27% 0.005 95.1)",
+          "oklch(39% 0.005 95.1)",
+          "oklch(51% 0.005 95.1)",
+          "oklch(63% 0.005 95.1)",
+          "oklch(75% 0.005 95.1)",
+          "oklch(87% 0.005 95.1)",
+          "oklch(95% 0.005 95.1)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Чернила",
+        "canonical": "#18211d",
+        "tonalRamp": [
+          "oklch(15% 0.015 166.2)",
+          "oklch(27% 0.015 166.2)",
+          "oklch(39% 0.015 166.2)",
+          "oklch(51% 0.015 166.2)",
+          "oklch(63% 0.015 166.2)",
+          "oklch(75% 0.015 166.2)",
+          "oklch(87% 0.015 166.2)",
+          "oklch(95% 0.015 166.2)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Приглушённые чернила",
+        "canonical": "#4e5b54",
+        "tonalRamp": [
+          "oklch(15% 0.020 162.1)",
+          "oklch(27% 0.020 162.1)",
+          "oklch(39% 0.020 162.1)",
+          "oklch(51% 0.020 162.1)",
+          "oklch(63% 0.020 162.1)",
+          "oklch(75% 0.020 162.1)",
+          "oklch(87% 0.020 162.1)",
+          "oklch(95% 0.020 162.1)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Редакционная линия",
+        "canonical": "#aeb7b0",
+        "tonalRamp": [
+          "oklch(15% 0.014 152.5)",
+          "oklch(27% 0.014 152.5)",
+          "oklch(39% 0.014 152.5)",
+          "oklch(51% 0.014 152.5)",
+          "oklch(63% 0.014 152.5)",
+          "oklch(75% 0.014 152.5)",
+          "oklch(87% 0.014 152.5)",
+          "oklch(95% 0.014 152.5)"
+        ]
+      },
+      "muza": {
+        "role": "secondary",
+        "displayName": "Фиолетовый «Музы»",
+        "canonical": "#6d4ad8",
+        "tonalRamp": [
+          "oklch(15% 0.206 288.7)",
+          "oklch(27% 0.206 288.7)",
+          "oklch(39% 0.206 288.7)",
+          "oklch(51% 0.206 288.7)",
+          "oklch(63% 0.206 288.7)",
+          "oklch(75% 0.206 288.7)",
+          "oklch(87% 0.206 288.7)",
+          "oklch(95% 0.206 288.7)"
+        ]
+      },
+      "muza-dark": {
+        "role": "secondary",
+        "displayName": "Глубокий фиолетовый",
+        "canonical": "#38227f",
+        "tonalRamp": [
+          "oklch(15% 0.147 286.7)",
+          "oklch(27% 0.147 286.7)",
+          "oklch(39% 0.147 286.7)",
+          "oklch(51% 0.147 286.7)",
+          "oklch(63% 0.147 286.7)",
+          "oklch(75% 0.147 286.7)",
+          "oklch(87% 0.147 286.7)",
+          "oklch(95% 0.147 286.7)"
+        ]
+      },
+      "prosto": {
+        "role": "tertiary",
+        "displayName": "Общественный зелёный",
+        "canonical": "#3f7f41",
+        "tonalRamp": [
+          "oklch(15% 0.115 144.4)",
+          "oklch(27% 0.115 144.4)",
+          "oklch(39% 0.115 144.4)",
+          "oklch(51% 0.115 144.4)",
+          "oklch(63% 0.115 144.4)",
+          "oklch(75% 0.115 144.4)",
+          "oklch(87% 0.115 144.4)",
+          "oklch(95% 0.115 144.4)"
+        ]
+      },
+      "prosto-dark": {
+        "role": "tertiary",
+        "displayName": "Глубокий зелёный",
+        "canonical": "#214c2b",
+        "tonalRamp": [
+          "oklch(15% 0.074 149.3)",
+          "oklch(27% 0.074 149.3)",
+          "oklch(39% 0.074 149.3)",
+          "oklch(51% 0.074 149.3)",
+          "oklch(63% 0.074 149.3)",
+          "oklch(75% 0.074 149.3)",
+          "oklch(87% 0.074 149.3)",
+          "oklch(95% 0.074 149.3)"
+        ]
+      },
+      "signal": {
+        "role": "primary",
+        "displayName": "Сигнальный оранжевый",
+        "canonical": "#f05a38",
+        "tonalRamp": [
+          "oklch(15% 0.191 34.2)",
+          "oklch(27% 0.191 34.2)",
+          "oklch(39% 0.191 34.2)",
+          "oklch(51% 0.191 34.2)",
+          "oklch(63% 0.191 34.2)",
+          "oklch(75% 0.191 34.2)",
+          "oklch(87% 0.191 34.2)",
+          "oklch(95% 0.191 34.2)"
+        ]
+      },
+      "signal-ink": {
+        "role": "primary",
+        "displayName": "Тёмный сигнальный",
+        "canonical": "#b33b21",
+        "tonalRamp": [
+          "oklch(15% 0.160 33.8)",
+          "oklch(27% 0.160 33.8)",
+          "oklch(39% 0.160 33.8)",
+          "oklch(51% 0.160 33.8)",
+          "oklch(63% 0.160 33.8)",
+          "oklch(75% 0.160 33.8)",
+          "oklch(87% 0.160 33.8)",
+          "oklch(95% 0.160 33.8)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Синий фокус",
+        "canonical": "#005fcc",
+        "tonalRamp": [
+          "oklch(15% 0.185 257.7)",
+          "oklch(27% 0.185 257.7)",
+          "oklch(39% 0.185 257.7)",
+          "oklch(51% 0.185 257.7)",
+          "oklch(63% 0.185 257.7)",
+          "oklch(75% 0.185 257.7)",
+          "oklch(87% 0.185 257.7)",
+          "oklch(95% 0.185 257.7)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Плакатный display",
+        "purpose": "Первый смысловой удар и самые крупные секционные заголовки."
+      },
+      "body": {
+        "displayName": "Редакционный текст",
+        "purpose": "Абзацы, пояснения и спокойное чтение длинного русского текста."
+      },
+      "label": {
+        "displayName": "Интерфейсная метка",
+        "purpose": "Действия, принадлежность, статусы и короткие индексные подписи."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mobile-menu-lift",
+        "value": "0 12px 24px rgba(24, 33, 29, 0.14)",
+        "purpose": "Отделяет только временную плавающую панель мобильной навигации."
+      }
+    ],
+    "motion": [
+      {
+        "name": "color-state",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Наблюдаемый переход цвета для ссылок-действий; без пространственного движения."
+      },
+      {
+        "name": "reduced-motion-reset",
+        "value": "0.01ms, 1 iteration",
+        "purpose": "В режиме reduced motion убирает анимации, переходы и smooth scroll, сохраняя понятные состояния."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ruled Action",
+      "kind": "button",
+      "refersTo": "ruled-action",
+      "description": "Основное текстовое действие с сигнальной нижней линией вместо залитой кнопки.",
+      "html": "<a class=\"ds-ruled-action\" href=\"#\">Выбрать направление <span aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-ruled-action { display: inline-flex; min-height: 3rem; width: fit-content; align-items: center; gap: 0.25rem; color: var(--ink, #18211d); font-family: var(--font-body, 'Golos Text Variable', 'Segoe UI', sans-serif); font-size: 0.875rem; font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--signal, #f05a38); transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1); } .ds-ruled-action:hover { color: var(--signal-ink, #b33b21); } .ds-ruled-action:focus-visible { outline: 3px solid var(--focus, #005fcc); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-ruled-action { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Desktop Navigation Link",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "Спокойная навигационная ссылка, которая получает оранжевое подчёркивание только в состоянии взаимодействия.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Основная навигация\"><a class=\"ds-nav-link\" href=\"#\">Проекты</a></nav>",
+      "css": ".ds-nav { background: var(--paper-soft, #fbfaf6); padding: 1rem 1.5rem; } .ds-nav-link { color: var(--ink, #18211d); font-family: var(--font-body, 'Golos Text Variable', 'Segoe UI', sans-serif); font-size: 1rem; font-weight: 500; text-decoration: none; text-decoration-color: var(--signal, #f05a38); text-decoration-thickness: 2px; text-underline-offset: 0.5rem; } .ds-nav-link:hover { text-decoration-line: underline; } .ds-nav-link:focus-visible { outline: 3px solid var(--focus, #005fcc); outline-offset: 4px; }"
+    },
+    {
+      "name": "Mobile Navigation",
+      "kind": "nav",
+      "refersTo": "mobile-menu",
+      "description": "Нативный details/summary с квадратным триггером, линейным списком и единственной системной тенью.",
+      "html": "<details class=\"ds-mobile-nav\" open><summary class=\"ds-menu-trigger\">Меню</summary><nav class=\"ds-mobile-panel\" aria-label=\"Мобильная навигация\"><ul class=\"ds-mobile-list\"><li><a href=\"#\">Организации <span aria-hidden=\"true\">→</span></a></li><li><a href=\"#\">Проекты <span aria-hidden=\"true\">→</span></a></li><li><a href=\"#\">Квиз <span aria-hidden=\"true\">→</span></a></li></ul></nav></details>",
+      "css": ".ds-mobile-nav { position: relative; width: min(19rem, calc(100vw - 2rem)); font-family: var(--font-body, 'Golos Text Variable', 'Segoe UI', sans-serif); color: var(--ink, #18211d); } .ds-menu-trigger { display: inline-flex; min-width: 2.75rem; min-height: 2.75rem; align-items: center; justify-content: center; border: 1px solid var(--ink, #18211d); padding: 0 0.75rem; background: transparent; font-weight: 600; cursor: pointer; list-style: none; } .ds-menu-trigger::-webkit-details-marker { display: none; } .ds-mobile-panel { margin-top: 0.75rem; width: 100%; border: 1px solid var(--ink, #18211d); background: var(--paper-soft, #fbfaf6); padding: 1.25rem; box-shadow: 0 12px 24px rgba(24, 33, 29, 0.14); } .ds-mobile-list { list-style: none; padding: 0; margin: 0; } .ds-mobile-list li + li { border-top: 1px solid var(--line, #aeb7b0); } .ds-mobile-list a { display: flex; min-height: 3rem; align-items: center; justify-content: space-between; color: inherit; font-weight: 500; text-decoration: none; } .ds-mobile-nav summary:focus-visible, .ds-mobile-list a:focus-visible { outline: 3px solid var(--focus, #005fcc); outline-offset: 4px; }"
+    },
+    {
+      "name": "Muza Identity Block",
+      "kind": "custom",
+      "refersTo": "organization-muza",
+      "description": "Насыщенное прямоугольное поле творческого направления с белой плакатной типографикой.",
+      "html": "<section class=\"ds-org-block ds-org-muza\"><span class=\"ds-org-kicker\">Творчество</span><p class=\"ds-org-title\">Голос, сцена, медиа, самовыражение</p></section>",
+      "css": ".ds-org-block { display: flex; min-height: 18rem; flex-direction: column; justify-content: space-between; padding: 2rem; color: #fff; font-family: var(--font-display, 'Unbounded Variable', Arial, sans-serif); border: 1px solid var(--ink, #18211d); border-radius: 0; } .ds-org-muza { background: var(--muza, #6d4ad8); } .ds-org-kicker { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; } .ds-org-title { max-width: 15ch; margin: 0; font-size: 1.875rem; font-weight: 500; line-height: 1.25; }"
+    },
+    {
+      "name": "Prosto Identity Block",
+      "kind": "custom",
+      "refersTo": "organization-prosto",
+      "description": "Насыщенное прямоугольное поле социальных инициатив с тем же общим ритмом и самостоятельным зелёным голосом.",
+      "html": "<section class=\"ds-org-block ds-org-prosto\"><span class=\"ds-org-kicker\">Социальные инициативы</span><p class=\"ds-org-title\">Идея, команда, действие, результат</p></section>",
+      "css": ".ds-org-block { display: flex; min-height: 18rem; flex-direction: column; justify-content: space-between; padding: 2rem; color: #fff; font-family: var(--font-display, 'Unbounded Variable', Arial, sans-serif); border: 1px solid var(--ink, #18211d); border-radius: 0; } .ds-org-prosto { background: var(--prosto, #3f7f41); } .ds-org-kicker { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; } .ds-org-title { max-width: 15ch; margin: 0; font-size: 1.875rem; font-weight: 500; line-height: 1.25; }"
+    },
+    {
+      "name": "Editorial Project Row",
+      "kind": "custom",
+      "refersTo": "project-row",
+      "description": "Линейная проектная запись на тёмном поле с честной фото-заглушкой, принадлежностью и статусом.",
+      "html": "<article class=\"ds-project-row\"><div class=\"ds-project-media\">Место для актуальной фотографии проекта</div><div class=\"ds-project-copy\"><p class=\"ds-project-meta\">«Муза» · образование + театр</p><h3 class=\"ds-project-title\">Кривое Зеркало</h3><p class=\"ds-project-summary\">Образовательно-творческий проект о медиаграмотности и распознавании манипуляций.</p><span class=\"ds-project-status\">Материал готовится</span></div></article>",
+      "css": ".ds-project-row { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 3.5rem; padding: 2rem 0; border-top: 1px solid #657069; background: var(--ink, #18211d); color: var(--paper, #f3f0e8); font-family: var(--font-body, 'Golos Text Variable', 'Segoe UI', sans-serif); } .ds-project-media { display: flex; min-height: 12rem; align-items: flex-end; padding: 1.25rem; background: #2c3832; color: #bfc8c2; font-size: 0.875rem; } .ds-project-copy { position: relative; padding-top: 0.75rem; } .ds-project-meta { margin: 0 0 1rem; color: #f8a993; font-size: 0.875rem; font-weight: 600; } .ds-project-title { margin: 0; max-width: 16ch; font-family: var(--font-display, 'Unbounded Variable', Arial, sans-serif); font-size: 2.25rem; font-weight: 500; line-height: 1.25; } .ds-project-summary { margin: 1.25rem 0 0; max-width: 58ch; color: #ced5d0; } .ds-project-status { display: block; margin-top: 1.5rem; color: #9ba69f; font-family: var(--font-display, 'Unbounded Variable', Arial, sans-serif); font-size: 0.75rem; text-transform: uppercase; } @media (max-width: 63.999rem) { .ds-project-row { grid-template-columns: 1fr; gap: 1.5rem; } .ds-project-title { font-size: 1.5rem; } }"
+    },
+    {
+      "name": "Quiz Fact Index",
+      "kind": "custom",
+      "refersTo": "quiz-fact-row",
+      "description": "Крупное табличное число и пояснение в линейной строке на сигнальном поле.",
+      "html": "<dl class=\"ds-quiz-facts\"><div class=\"ds-quiz-fact\"><dt>участников в команде</dt><dd>15</dd></div><div class=\"ds-quiz-fact\"><dt>тура-тайника</dt><dd>3</dd></div><div class=\"ds-quiz-fact\"><dt>вопросов</dt><dd>30</dd></div></dl>",
+      "css": ".ds-quiz-facts { margin: 0; border-top: 1px solid color-mix(in srgb, var(--ink, #18211d) 60%, transparent); background: var(--signal, #f05a38); color: var(--ink, #18211d); font-family: var(--font-body, 'Golos Text Variable', 'Segoe UI', sans-serif); } .ds-quiz-fact { display: grid; grid-template-columns: 6rem 1fr; align-items: baseline; padding: 1.25rem 0; border-bottom: 1px solid color-mix(in srgb, var(--ink, #18211d) 60%, transparent); } .ds-quiz-fact dt { grid-column: 2; } .ds-quiz-fact dd { grid-column: 1; grid-row: 1; margin: 0; font-family: var(--font-display, 'Unbounded Variable', Arial, sans-serif); font-size: 2.25rem; font-weight: 600; font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Карта участия",
+    "overview": "Система соединяет живой общественный журнал и локальный культурный плакат. Тёплая бумажная основа, плотная акцидентная кириллица, линейные маршруты и чередование светлых, тёмных и сигнальных полей помогают человеку не рассматривать витрину, а выбирать путь к организации, проекту или игре.\n\nОбщий визуальный позвоночник принадлежит всей платформе, а фиолетовый и зелёный сохраняют различимость двух НКО. Оранжевый работает как отдельный сигнал участия. Система собрана code-first и остаётся предварительной: реальные логотипы и документальные фотографии ещё не получены, поэтому нынешние текстовые знаки и цветовые заглушки не объявляются финальной айдентикой.",
+    "keyCharacteristics": [
+      "Тёплая бумага и почти чёрные чернила вместо стерильного белого интерфейса.",
+      "Плакатная Unbounded для коротких смысловых ударов, Golos Text для чтения и навигации.",
+      "Редакционные линии, индексы и развороты вместо сетки одинаковых карточек.",
+      "Фиолетовый и зелёный как раздельные голоса НКО; оранжевый как приглашение участвовать.",
+      "Квадратные, плоские формы и честные placeholders до появления подтверждённых материалов."
+    ],
+    "rules": [
+      {
+        "name": "The Three-Voice Rule",
+        "body": "Фиолетовый обозначает только «Музу», зелёный — только «пРОСТо», оранжевый — участие и игру; не менять эти роли местами ради декора.",
+        "section": "colors"
+      },
+      {
+        "name": "The Provisional Identity Rule",
+        "body": "До получения актуальных логотипов и фотографий палитра остаётся заменяемой рабочей системой, а не утверждённым брендбуком.",
+        "section": "colors"
+      },
+      {
+        "name": "The Short Display Rule",
+        "body": "Unbounded не используется для абзацев: крупный текст должен оставаться коротким, ритмичным и переноситься осознанно.",
+        "section": "typography"
+      },
+      {
+        "name": "The Route-Not-Grid Rule",
+        "body": "Повторяющийся контент сначала проектируется как маршрут, индекс или редакционный разворот; карточка допустима только для действительно самодостаточного объекта.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-by-Default Rule",
+        "body": "Не добавлять тени постоянным секциям и объектам; подъём означает временный слой интерфейса.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** сохранять тёплую бумагу, чернила и строгие линии как общий визуальный позвоночник обеих НКО.",
+      "**Do** использовать фиолетовый, зелёный и оранжевый по правилу трёх голосов и сопровождать цвет текстовой принадлежностью.",
+      "**Do** строить списки как индексы, маршруты и редакционные развороты с ясным мобильным порядком.",
+      "**Do** заменять фото-заглушки документальными изображениями реальных людей, проектов и мест только после получения прав и актуальных материалов.",
+      "**Do** сохранять видимый keyboard focus, touch targets и полный режим `prefers-reduced-motion: reduce`."
+    ],
+    "donts": [
+      "**Don't** выдавать текущие текстовые знаки, фотографии-заглушки или палитру за окончательную айдентику до получения реальных логотипов и фотоматериалов.",
+      "**Don't** превращать секции в одинаковые rounded cards, gradient cards, glass-панели или glow-композиции.",
+      "**Don't** использовать фиолетовый и зелёный как взаимозаменяемые декоративные акценты вне соответствующей НКО.",
+      "**Don't** добавлять perpetual, ambient или декоративную анимацию; движение допустимо только для feedback, hierarchy, navigation или progress.",
+      "**Don't** ослаблять контраст, фокус или текстовые метки ради плакатной выразительности."
+    ]
+  }
+}
