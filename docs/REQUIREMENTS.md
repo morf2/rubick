@@ -109,22 +109,22 @@
 
 ## Нефункциональные требования
 
-| ID     | Требование                                      | Статус                         | Критерий приемки                                                                                                                            |
-| ------ | ----------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| NFR-01 | Next.js + React + TypeScript strict             | Реализовано в foundation       | Next.js 16.3.1, React 19.2.8 и TypeScript 6.0.3; `pnpm typecheck` проходит без ошибок                                                       |
-| NFR-02 | Tailwind CSS                                    | Реализовано в foundation       | Tailwind CSS 4.3.3 подключён через PostCSS; стили опираются на CSS design tokens                                                            |
-| NFR-03 | Motion/Framer Motion                            | Подтверждено ТЗ                | используется только в Client leaves и только с функцией                                                                                     |
-| NFR-04 | React Hook Form + Zod                           | Foundation готов               | зависимости зафиксированы; текущий static content проверяется Zod, формы появятся после утверждения их сценариев                            |
-| NFR-05 | `prefers-reduced-motion`                        | Автопроверка foundation        | Playwright подтверждает reduce media query и отключение smooth scroll; будущие motion-сценарии проверяются отдельно                         |
-| NFR-06 | WCAG 2.2 AA                                     | Автопроверка foundation        | Axe не находит нарушений на `/` и `/quiz` в трёх профилях; перед release обязательны полный маршрутный аудит и ручной keyboard pass         |
-| NFR-07 | SEO и индексируемость публичного контента       | Предложено                     | metadata, canonical, sitemap, robots и structured data                                                                                      |
-| NFR-08 | Производительность                              | Предложено                     | цели Core Web Vitals утверждаются перед release                                                                                             |
-| NFR-09 | Безопасность форм и файлов                      | Подтверждено правилами проекта | validation, rate limit, file policy, privacy и review                                                                                       |
-| NFR-10 | CMS-независимый UI                              | Предложено                     | UI получает typed view models через adapter                                                                                                 |
-| NFR-11 | Разделение публичного контента и данных квиза   | Подтверждено правилами проекта | персональные данные/ответы не доступны из публичной CMS, client bundle и публичных API                                                      |
-| NFR-12 | Аудит критических действий                      | Предложено                     | допуск команды, изменение баллов, санкции, публикация результатов и выгрузки имеют actor/time/reason                                        |
-| NFR-13 | Безопасная парольная авторизация администратора | Подтверждено правилами проекта | пароль хранится только как стойкий hash, сессия — в HttpOnly cookie; login rate-limited; секреты отсутствуют в Git, логах и `NEXT_PUBLIC_*` |
-| NFR-14 | CI quality gate                                 | Реализовано в foundation       | GitHub Actions на push/PR в `main`: frozen install, format, lint, typecheck, unit/component tests и production build                        |
+| ID     | Требование                                      | Статус                         | Критерий приемки                                                                                                                         |
+| ------ | ----------------------------------------------- | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| NFR-01 | Next.js + React + TypeScript strict             | Реализовано в foundation       | Next.js 16.3.1, React 19.2.8 и TypeScript 6.0.3; `pnpm typecheck` проходит без ошибок                                                    |
+| NFR-02 | Tailwind CSS                                    | Реализовано в foundation       | Tailwind CSS 4.3.3 подключён через PostCSS; стили опираются на CSS design tokens                                                         |
+| NFR-03 | Motion/Framer Motion                            | Подтверждено ТЗ                | используется только в Client leaves и только с функцией                                                                                  |
+| NFR-04 | React Hook Form + Zod                           | Foundation готов               | зависимости зафиксированы; текущий static content проверяется Zod, формы появятся после утверждения их сценариев                         |
+| NFR-05 | `prefers-reduced-motion`                        | Автопроверка foundation        | Playwright подтверждает reduce media query и отключение smooth scroll; будущие motion-сценарии проверяются отдельно                      |
+| NFR-06 | WCAG 2.2 AA                                     | Автопроверка foundation        | Axe не находит нарушений на `/` и `/quiz` в трёх профилях; перед release обязательны полный маршрутный аудит и ручной keyboard pass      |
+| NFR-07 | SEO и индексируемость публичного контента       | Предложено                     | metadata, canonical, sitemap, robots и structured data                                                                                   |
+| NFR-08 | Производительность                              | Предложено                     | цели Core Web Vitals утверждаются перед release                                                                                          |
+| NFR-09 | Безопасность форм и файлов                      | Подтверждено правилами проекта | validation, rate limit, file policy, privacy и review                                                                                    |
+| NFR-10 | CMS-независимый UI                              | Schema foundation готов        | полная Zod-модель и inferred view types не зависят от CMS SDK; adapter/mapping реализуются после выбора CMS                              |
+| NFR-11 | Разделение публичного контента и данных квиза   | Подтверждено правилами проекта | персональные данные/ответы не доступны из публичной CMS, client bundle и публичных API                                                   |
+| NFR-12 | Аудит критических действий                      | Предложено                     | допуск команды, изменение баллов, санкции, публикация результатов и выгрузки имеют actor/time/reason                                     |
+| NFR-13 | Безопасная парольная авторизация администратора | Architecture foundation        | `docs/AUTH.md`: no sign-up, Argon2id, server authorization, HttpOnly cookie, shared rate limit, audit; код ждёт выбора CMS/session owner |
+| NFR-14 | CI quality gate                                 | Реализовано в foundation       | GitHub Actions на push/PR в `main`: frozen install, format, lint, typecheck, unit/component tests и production build                     |
 
 ## Визуальные ограничения
 

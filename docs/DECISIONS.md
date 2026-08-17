@@ -40,6 +40,10 @@
 | D-027 | Первый visual slice строить code-first в направлении «локальная карта участия»                  | Accepted   | пользователь попросил сразу перейти к вёрстке; система продолжает направление общественного журнала и культурного плаката                                      |
 | D-028 | Использовать Vitest/Testing Library для unit/component и Playwright/Axe для E2E/a11y foundation | Accepted   | быстрые проверки доменных границ дополняются реальным Chromium в desktop, 320 px и reduced-motion режимах; расширение browser matrix выполняется перед release |
 | D-029 | Запускать основной CI quality gate в GitHub Actions                                             | Accepted   | официальный checkout/setup-node и pnpm action v6; frozen install, format, lint, typecheck, unit/component tests и build на push/PR в main                      |
+| D-030 | Не иметь публичной регистрации администратора; доступ создаётся закрытой процедурой             | Accepted   | в MVP один назначенный организациями admin; пароль/hash/secret не попадают в Git, URL, client bundle, issue или чат                                            |
+| D-031 | Использовать native auth выбранной CMS для редакционного контура                                | Proposed   | предотвращает две учётные системы; окончательно зависит от CMS и hosting model                                                                                 |
+| D-032 | Выбирать custom auth для quiz admin вместе с transactional store и session revocation           | Proposed   | квиз содержит ПД, неизменяемые ответы и критические операции; stateless cookie без отзыва недостаточна как окончательная production-модель                     |
+| D-033 | Сделать Zod 4 единственным runtime-контрактом контента между CMS adapter и UI                   | Accepted   | strict schemas по доменам, discriminated unions для разных форматов, ISO-границы, безопасные URL и inferred TypeScript types                                   |
 
 ## Шаблон нового решения
 

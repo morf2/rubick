@@ -59,6 +59,7 @@ When skills disagree, use `$taste` to choose the visual spine, `$impeccable` to 
 - Put URL-relevant filters, pagination, and active categories in search params.
 - Isolate game and quiz engines from editorial rendering. Persist only the minimum state needed for progress or submissions.
 - Keep editorial CMS content separate from quiz participants, team sessions, answers, scoring, sanctions, and certificates. The latter require a protected transactional store and server-side authorization.
+- Before any admin/auth work, read `docs/AUTH.md`. Do not add public sign-up, hardcoded credentials, a second account system, or a production session until the CMS/session owner and shared rate-limit storage are decided.
 
 ## TypeScript and validation
 

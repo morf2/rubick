@@ -33,6 +33,9 @@
 - Playwright Test и Axe с E2E-проверками главной и `/quiz` на desktop, 320 px и в reduced-motion режиме.
 - Скрипты `test`, `test:watch`, `test:coverage` и `test:e2e`; отчёты coverage/Playwright исключены из Git.
 - GitHub Actions workflow с минимальными permissions, frozen lockfile и автоматическими format/lint/typecheck/test/build gates.
+- `docs/AUTH.md` с бизнес-правилами единственного admin-аккаунта, UX-состояниями, Argon2id/cookie/rate-limit/audit требованиями и decision gate.
+- Доменная Zod 4 content model для организаций, людей, проектов, публикаций, событий, материалов, интерактивов и услуг.
+- Discriminated unions публикаций, форматов событий, способов выдачи материалов и игровых механик; 8 model-тестов runtime-контрактов.
 
 ### Changed
 
@@ -53,6 +56,9 @@
 - Активный foundation-шаг перенесён с M1.5 на M1.6 после успешного прогона 5 unit/component и 6 E2E-тестов.
 - PostCSS обновлён с уязвимой версии 8.5.6 до 8.5.26; повторный `pnpm audit` не находит известных уязвимостей.
 - M1.6 закрыт после локального quality/security gate; следующим шагом отмечен отдельный auth-design M1.9.
+- M1.9 переведён в ожидающий статус: auth-архитектура готова, код не создаётся до выбора CMS и владельца сессии; активный шаг перенесён на M2.1.
+- Три legacy-проекта переведены на массив связей `organizationIds`, чтобы поддержать совместные проекты двух НКО без UI-условий.
+- M2.1 закрыт после расширения content contract и 13 успешно пройденных unit/component-тестов; активный шаг перенесён на выбор CMS M2.2.
 
 ### Removed
 

@@ -37,14 +37,14 @@
 - [x] M1.6 Настроить CI: lint, typecheck, unit tests, build.
 - [x] M1.7 Создать базовую структуру `app/modules/components/lib/styles`.
 - [x] M1.8 Создать typed content repository interfaces без привязки к CMS SDK.
-- [ ] **M1.9 Подготовить безопасный auth foundation для одной admin-учётной записи без hardcoded/shared secrets. ◀ НАЧИНАЕМ ЗДЕСЬ**
+- [~] M1.9 Подготовить безопасный auth foundation для одной admin-учётной записи без hardcoded/shared secrets: архитектура зафиксирована в `docs/AUTH.md`, реализация ожидает выбора CMS/session owner.
 
 **Выход M1:** проверяемый production foundation и первый вертикальный срез без БД, админки и runtime квиза; временный контент явно помечен и заменяется из одного источника.
 
 ## M2 — Content platform
 
-- [ ] M2.1 Описать Zod schemas: Organization, Person, Project, Publication, Event, Material, Interactive, Service.
-- [ ] M2.2 Настроить CMS schemas, роли, preview и publication workflow для новостей/фотографий.
+- [x] M2.1 Описать Zod schemas: Organization, Person, Project, Publication, Event, Material, Interactive, Service.
+- [ ] **M2.2 Настроить CMS schemas, роли, preview и publication workflow для новостей/фотографий. ◀ НАЧИНАЕМ ЗДЕСЬ**
 - [ ] M2.3 Реализовать CMS adapter и view-model mapping.
 - [ ] M2.4 Настроить изображения, документы, file metadata и download policy.
 - [ ] M2.5 Подготовить seed/import только из утвержденного контента.
@@ -146,3 +146,5 @@
 | 2026-08-17 | M1.1–M1.4, M1.7–M1.8    | Созданы Git/Next.js foundation, strict TypeScript, Tailwind, typed repository и responsive slice; mobile/desktop и review пройдены |
 | 2026-08-17 | M1.5                    | Настроены Vitest/Testing Library и Playwright/Axe; 5 unit/component и 6 E2E-проверок проходят, включая 320 px и reduced motion     |
 | 2026-08-17 | M1.6                    | Добавлен GitHub Actions quality gate: frozen install, format, lint, typecheck, 5 unit/component-тестов и production build          |
+| 2026-08-17 | M1.9 foundation         | Зафиксированы admin-auth boundaries, UX, Argon2id/cookie/rate-limit/audit rules; код ожидает выбора CMS и session owner            |
+| 2026-08-17 | M2.1                    | Полная Zod 4 content model разделена по доменам; strict/discriminated schemas и 8 новых model-тестов проходят                      |

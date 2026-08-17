@@ -18,7 +18,9 @@ describe("site content", () => {
 
     expect(
       siteContent.projects.every((project) =>
-        organizationIds.has(project.organizationId),
+        project.organizationIds.every((organizationId) =>
+          organizationIds.has(organizationId),
+        ),
       ),
     ).toBe(true);
   });

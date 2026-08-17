@@ -49,8 +49,13 @@ export function ProjectIndex({ organizations, projects }: ProjectIndexProps) {
               <div className="grid gap-6 sm:grid-cols-[1fr_auto] sm:items-start lg:py-3">
                 <div>
                   <p className="mb-4 text-sm font-semibold text-[#f8a993]">
-                    {organizationNames.get(project.organizationId)} ·{" "}
-                    {project.format}
+                    {project.organizationIds
+                      .map((organizationId) =>
+                        organizationNames.get(organizationId),
+                      )
+                      .filter((name): name is string => name !== undefined)
+                      .join(" + ")}{" "}
+                    · {project.format}
                   </p>
                   <h3 className="font-display max-w-[16ch] text-2xl leading-tight font-medium sm:text-4xl">
                     {project.title}

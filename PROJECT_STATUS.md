@@ -2,9 +2,9 @@
 
 **Обновлено:** 2026-08-17
 
-**Текущая веха:** M1 — Foundation
+**Текущая веха:** M2 — Content platform
 
-**Состояние:** технический foundation, первый адаптивный vertical slice, тестовый контур и GitHub Actions CI готовы.
+**Состояние:** M1 foundation готов; auth-архитектура зафиксирована и ожидает выбора CMS/session owner; начинаем полную контентную модель M2.
 
 ## Что уже сделано
 
@@ -39,6 +39,11 @@
 - Добавлен GitHub Actions quality gate для frozen install, formatting, lint, strict typecheck, unit/component tests и production build.
 - Перед первым коммитом проведён security review: секреты и опасный HTML не найдены, `.env` исключены, `pnpm audit` не находит известных уязвимостей.
 - Уязвимый `postcss@8.5.6` обновлён до исправленного `8.5.26`; после обновления повторно пройдены build и все 11 автоматизированных проверок.
+- Создан `docs/AUTH.md`: no-sign-up policy, UX входа, Argon2id, server authorization, cookie, rate-limit, audit и session-revocation требования.
+- Чтобы не создавать две учётные системы, auth-код отложен до выбора CMS и владельца редакционной/quiz-сессии.
+- Полная Zod 4 content model разделена по доменам: Organization, Person, Project, Publication, Event, Material, Interactive и Service.
+- Публикации, события, материалы и интерактивы заданы discriminated unions; проверяются ISO-даты, URL, внутренние пути, связи двух НКО и уникальность ID/slug внутри коллекции.
+- Текущий static repository автоматически получает пустые новые коллекции без выдуманного контента; 13 unit/component-тестов проходят.
 
 ## Что не начато
 
@@ -58,7 +63,7 @@
 
 ## Следующий шаг
 
-**M1.9 — спроектировать безопасный admin-auth foundation** без hardcoded/shared secrets. До начала требуется отдельное подтверждение auth-подхода; БД, полноценная админка и runtime квиза ещё не реализуются.
+**M2.2 — выбрать и спроектировать CMS:** schemas, роли, preview и publication workflow для новостей/фотографий. Перед установкой нужно утвердить hosting/data locality и редакционную auth-модель; БД квиза и runtime остаются отдельными.
 
 См. первый незакрытый пункт с маркером `◀ НАЧИНАЕМ ЗДЕСЬ` в `docs/BUILD_PLAN.md`.
 
