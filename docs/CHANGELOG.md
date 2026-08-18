@@ -6,6 +6,17 @@
 
 ### Added
 
+- Server-side политика административных паролей (16–128 символов, блокировка повторяющихся и типовых вариантов) с unit-тестами и Payload field error.
+- Self-hosted Payload CMS 3.88.0 с русской админкой на `/admin` и PostgreSQL adapter.
+- Docker Compose окружение PostgreSQL 17 с healthcheck и постоянным локальным volume.
+- Payload-коллекции `Users`, `Organizations`, `Media` и `Publications` с server-side access control.
+- Черновики, история версий, публикация/снятие публикаций и защищённый frontend-предпросмотр новостей и анонсов.
+- Медиатека изображений с обязательными alt, правами, связью с НКО, focal point, форматами и лимитом 10 МБ.
+- Начальная версионируемая PostgreSQL migration и сгенерированные строгие Payload types.
+- `docs/CMS.md` с локальным runbook, first-admin bootstrap и production gates.
+- Security overrides для исправленных DOMPurify 3.4.13 и esbuild 0.25.12; повторный production audit не находит известных уязвимостей.
+- Локальный PostgreSQL опубликован только на loopback `127.0.0.1:5435`, чтобы dev-пароль не открывал базу в локальную сеть.
+- CI build environment для генерации Payload import map/types без подключения к рабочей базе или production-секретам.
 - Git/Node/pnpm foundation с зафиксированным lockfile и allowlist для native dependency build.
 - Next.js 16 App Router приложение с React 19, TypeScript strict, Tailwind CSS 4, ESLint и Prettier.
 - Self-hosted кириллические variable fonts Golos Text и Unbounded (OFL-1.1).
@@ -39,6 +50,10 @@
 
 ### Changed
 
+- Админка получила переключение между светлой, тёмной и системной темами; обе палитры контрастны, используют Golos Text и сигнальный оранжевый для действий, active state и focus.
+- D-007, D-008, D-031, D-034 и D-035 приняты: Payload + PostgreSQL + native auth для editorial CMS; quiz PII/runtime остаётся отдельно.
+- Публичные маршруты перенесены в route group `(frontend)`, а Payload admin/API изолированы в `(payload)` без изменения URL `/` и `/quiz`.
+- M2.2 закрыт; маркер начала не перенесён, M2.3 ожидает отдельного подтверждения пользователя.
 - Активная разработка переведена из M0 в M1 по прямому разрешению пользователя; незакрытые внешние вопросы M0 остаются release gates.
 - D-005 и D-006 приняты: одна App Router платформа, Server Components по умолчанию и минимальный Client leaf для мобильного меню.
 - Точные версии стека и runtime зафиксированы в `PRODUCT.md` и `docs/DECISIONS.md`.

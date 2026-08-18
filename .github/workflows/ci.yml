@@ -20,7 +20,10 @@ jobs:
     timeout-minutes: 15
     env:
       CI: true
+      DATABASE_URL: postgresql://ci:ci@127.0.0.1:5432/ci
       NEXT_TELEMETRY_DISABLED: 1
+      PAYLOAD_PUBLIC_SERVER_URL: http://localhost:3000
+      PAYLOAD_SECRET: ci-only-build-secret-not-used-by-a-running-server
 
     steps:
       - name: Checkout repository

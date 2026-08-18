@@ -1,3 +1,7 @@
 allowBuilds:
+  esbuild: true
   unrs-resolver: true
 confirmModulesPurge: false
+overrides:
+  "@esbuild-kit/core-utils>esbuild": 0.25.12
+  dompurify: 3.4.13

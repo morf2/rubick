@@ -10,6 +10,7 @@ export default defineConfig([
     "out/**",
     "build/**",
     "coverage/**",
+    "src/migrations/**",
     "next-env.d.ts",
   ]),
 ]);

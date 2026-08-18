@@ -1,0 +1,35 @@
+import type { ServerFunctionClient } from "payload";
+
+import "@fontsource-variable/golos-text";
+import "@payloadcms/next/css";
+import config from "@payload-config";
+import { RootLayout, handleServerFunctions } from "@payloadcms/next/layouts";
+
+import { importMap } from "./admin/importMap.js";
+import "./custom.css";
+
+const serverFunction: ServerFunctionClient = async (args) => {
+  "use server";
+  return handleServerFunctions({
+    ...args,
+    config,
+    importMap,
+  });
+};
+
+export default function PayloadLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <RootLayout
+      config={config}
+      htmlProps={{ lang: "ru" }}
+      importMap={importMap}
+      serverFunction={serverFunction}
+    >
+      {children}
+    </RootLayout>
+  );
+}

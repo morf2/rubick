@@ -24,6 +24,10 @@
 /.playwright-cli
 /.impeccable/review
 
+# Payload CMS local uploads and generated admin map
+/media/
+/src/app/(payload)/admin/importMap.js
+
 # tooling
 *.tsbuildinfo
 .eslintcache

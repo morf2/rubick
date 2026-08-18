@@ -1,6 +1,6 @@
 # Архитектура авторизации администратора
 
-> Статус: архитектурный foundation M1.9. Реализация входа намеренно отложена до выбора CMS и инфраструктуры, чтобы не создать две независимые учётные системы.
+> Статус: editorial foundation реализован на Payload native auth. Production hardening и отдельный quiz-admin auth остаются release gates.
 
 ## 1. Границы MVP
 
@@ -10,15 +10,16 @@
 - Конкретного администратора выбирают организации. Разработчик не определяет владельца доступа и не хранит его пароль.
 - Скрытая ссылка или отсутствие кнопки не считаются защитой: каждый admin route, Server Action и Route Handler проверяет права на сервере.
 
-## 2. Почему вход пока не реализуется
+## 2. Реализованный editorial auth
 
-Выбор CMS определяет владельца редакционной авторизации:
+Payload CMS является владельцем редакционной авторизации:
 
-1. Directus, Payload или другая CMS уже предоставляет пользователей, сессии, восстановление доступа и роли.
-2. Квиз требует отдельного transactional store, серверной авторизации и audit trail; его нельзя защищать только CMS-сессией без явной интеграции.
-3. Установка Auth.js/Better Auth до выбора CMS может создать два пароля для одного сотрудника, две процедуры отзыва доступа и лишнюю поверхность атаки.
+1. `/admin/create-first-user` доступен только пока таблица пользователей пуста; первый аккаунт создаётся до публичного запуска.
+2. После bootstrap создание, чтение, изменение и удаление пользователей требует действующей admin-сессии; публичного постоянного sign-up нет.
+3. Cookie использует `SameSite=Lax`, `Secure` в production; token действует 4 часа, после 5 неудачных попыток аккаунт блокируется на 10 минут.
+4. Пароль и `PAYLOAD_SECRET` не находятся в Git; локальный `.env` игнорируется.
 
-Рекомендуемый путь: использовать native auth выбранной CMS для редакционного контента, а способ входа в custom quiz admin утвердить вместе с его БД и hosting model. Общий вход допустим только после документированной интеграции и единого владельца сессии.
+Квиз по-прежнему требует отдельного transactional store, server authorization, shared rate limiting и audit trail. Способ входа в custom quiz admin утверждается вместе с его БД; CMS-сессия не расширяется на quiz runtime автоматически.
 
 ## 3. Бизнес-правила
 
@@ -48,6 +49,8 @@
 
 - В Git разрешены только названия переменных в `.env.example`; реальные значения хранятся в secret storage окружения.
 - Пароль никогда не хранится и не логируется открытым текстом, не передаётся через URL, `NEXT_PUBLIC_*`, issue или чат с разработчиком.
+- Payload server-side validation требует от административного пароля 16–128 символов и отклоняет повторяющиеся и типовые предсказуемые варианты. Длинные парольные фразы, вставка из password manager и любые Unicode-символы разрешены; обязательной композиции из регистра/цифр/символов нет.
+- Политика применяется при создании первого администратора, создании следующего пользователя, смене и восстановлении пароля. Клиентская подсказка не считается защитой и не заменяет server-side validation.
 - Для нового custom auth используется Argon2id с уникальной солью. Минимальный профиль — не слабее OWASP: 19 MiB памяти, 2 итерации, parallelism 1; параметры уточняются нагрузочным тестом hosting-среды.
 - `AUTH_SECRET`/эквивалент генерируется криптографически случайно отдельно для dev, staging и production.
 - Первичная установка и смена пароля выполняются локальным/серверным CLI после выбора библиотеки; публичного endpoint смены пароля до подключения защищённой доставки нет.
@@ -121,5 +124,7 @@ proxy.ts             optimistic cookie check, never the only guard
 
 - [Next.js Authentication Guide](https://nextjs.org/docs/app/guides/authentication)
 - [Next.js async cookies API](https://nextjs.org/docs/app/api-reference/functions/cookies)
+- [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+- [Payload Collection Hooks](https://payloadcms.com/docs/hooks/collections)
 - [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
 - [Better Auth session management](https://better-auth.com/docs/concepts/session-management)

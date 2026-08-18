@@ -2,13 +2,14 @@
   "name": "two-ngo-platform",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "packageManager": "pnpm@11.19.0",
   "engines": {
     "node": ">=22.23.1"
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "payload generate:importmap && payload generate:types && next build",
     "start": "next start",
     "start:test": "next start -p 3100",
     "lint": "eslint .",
@@ -19,16 +20,27 @@
     "test:coverage": "vitest run --coverage",
     "test:e2e": "pnpm run build && playwright test",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "payload": "payload",
+    "payload:importmap": "payload generate:importmap",
+    "payload:types": "payload generate:types",
+    "db:migrate": "payload migrate",
+    "db:migration:create": "payload migrate:create"
   },
   "dependencies": {
     "@fontsource-variable/golos-text": "5.3.0",
     "@fontsource-variable/unbounded": "5.3.0",
+    "@payloadcms/db-postgres": "3.88.0",
+    "@payloadcms/next": "3.88.0",
+    "@payloadcms/richtext-lexical": "3.88.0",
+    "@payloadcms/translations": "3.88.0",
     "motion": "13.1.0",
     "next": "16.3.1",
+    "payload": "3.88.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "react-hook-form": "7.85.0",
+    "sharp": "0.35.3",
     "zod": "4.4.3"
   },
   "devDependencies": {
@@ -43,6 +55,7 @@
     "@types/react": "19.2.14",
     "@types/react-dom": "19.2.3",
     "@vitest/coverage-v8": "4.1.10",
+    "esbuild": "0.28.2",
     "eslint": "9.39.5",
     "eslint-config-next": "16.3.1",
     "jsdom": "30.0.1",

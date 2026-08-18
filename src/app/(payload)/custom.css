@@ -1,0 +1,101 @@
+:root {
+  /* Shared editorial neutrals: warm paper to deep green ink. */
+  --color-base-0: #fbfaf6;
+  --color-base-50: #f5f1e8;
+  --color-base-100: #ece8de;
+  --color-base-150: #ded8cc;
+  --color-base-200: #cec8bc;
+  --color-base-250: #bcb7ac;
+  --color-base-300: #aaa79e;
+  --color-base-350: #999a91;
+  --color-base-400: #898c84;
+  --color-base-450: #787f77;
+  --color-base-500: #68736b;
+  --color-base-550: #59665e;
+  --color-base-600: #4e5b54;
+  --color-base-650: #435049;
+  --color-base-700: #38453e;
+  --color-base-750: #2e3a34;
+  --color-base-800: #26312b;
+  --color-base-850: #202a25;
+  --color-base-900: #18211d;
+  --color-base-950: #111914;
+  --color-base-1000: #0b110d;
+
+  --ngo-signal: #f05a38;
+  --ngo-signal-hover: #f47a5e;
+  --font-body: "Golos Text Variable", "Segoe UI", sans-serif;
+  --accessibility-outline: 3px solid #005fcc;
+  --accessibility-outline-offset: 3px;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --ngo-signal: #ff795a;
+  --ngo-signal-hover: #ff947b;
+  --accessibility-outline: 3px solid #ff947b;
+
+  color-scheme: dark;
+}
+
+body {
+  accent-color: var(--ngo-signal);
+  caret-color: var(--ngo-signal);
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.025em;
+}
+
+::selection {
+  color: #18211d;
+  background: var(--ngo-signal-hover);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--theme-elevation-600);
+  opacity: 1;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: var(--accessibility-outline) !important;
+  outline-offset: var(--accessibility-outline-offset) !important;
+}
+
+.btn--style-primary {
+  --color: #18211d;
+  --bg-color: var(--ngo-signal);
+  --hover-color: #18211d;
+  --hover-bg: var(--ngo-signal-hover);
+  --btn-font-weight: 600;
+}
+
+.btn--style-primary.btn--disabled {
+  --color: var(--theme-elevation-600);
+  --bg-color: var(--theme-elevation-150);
+  --hover-color: var(--theme-elevation-600);
+  --hover-bg: var(--theme-elevation-150);
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration-color: var(--ngo-signal);
+}
+
+.nav__link-indicator {
+  background: var(--ngo-signal);
+}

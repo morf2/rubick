@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import "@fontsource-variable/golos-text";
 import "@fontsource-variable/unbounded";
-import "./globals.css";
+import "../globals.css";
 
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "Проекты, события, материалы и игровые форматы двух некоммерческих организаций Рубцовска.",
 };
 
-export default async function RootLayout({
+export default async function FrontendLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
